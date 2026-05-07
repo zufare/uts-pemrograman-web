@@ -1,0 +1,625 @@
+/* Body */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #141e30, #243b55);
+    color: white;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: rgba(0,0,0,0.5);
+    backdrop-filter: blur(5px);
+}
+
+/* Logo */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Menu */
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+/* Hover */
+.menu a:hover {
+    color: cyan;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    margin-top: 80px;
+    padding: 20px;
+}
+
+/* Foto */
+.foto {
+    width: 220px;
+    border-radius: 50%;
+    border: 5px solid white;
+    transition: 0.5s;
+}
+
+/* Hover Foto */
+.foto:hover {
+    transform: scale(1.05);
+}
+
+/* Deskripsi */
+.deskripsi {
+    width: 60%;
+    margin: auto;
+    margin-top: 15px;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background-color: cyan;
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Hover Button */
+.btn:hover {
+    background-color: white;
+    transform: scale(1.05);
+}
+
+/* Container */
+.container {
+    text-align: center;
+    padding: 50px;
+}
+
+/* About Text */
+.about-text {
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+/* Table */
+table {
+    width: 60%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Table Cell */
+th, td {
+    padding: 15px;
+    border-bottom: 1px solid #ccc;
+}
+
+/* Header */
+th {
+    background-color: #1e90ff;
+    color: white;
+}
+
+/* Hover Table */
+tr:hover {
+    background-color: #f2f2f2;
+}
+
+/* Contact Box */
+.contact-box {
+    width: 50%;
+    margin: auto;
+    background-color: rgba(255,255,255,0.1);
+    padding: 30px;
+    border-radius: 15px;
+    font-size: 18px;
+    line-height: 2;
+}
+
+/* Animasi */
+.fade {
+    animation: fadeIn 1.5s;
+}
+
+/* Keyframes */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Background Animation Object */
+.circle {
+    position: fixed;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.1);
+    animation: gerak 10s linear infinite;
+    z-index: -1;
+}
+
+/* Circle 1 */
+.satu {
+    width: 120px;
+    height: 120px;
+    top: 10%;
+    left: 10%;
+}
+
+/* Circle 2 */
+.dua {
+    width: 180px;
+    height: 180px;
+    bottom: 10%;
+    right: 10%;
+
+    animation-duration: 15s;
+}
+
+/* Circle 3 */
+.tiga {
+    width: 80px;
+    height: 80px;
+    top: 50%;
+    left: 70%;
+
+    animation-duration: 8s;
+}
+
+/* Animation */
+@keyframes gerak {
+    0% {
+        transform: rotate(0deg) translateY(0px);
+    }
+
+    50% {
+        transform: rotate(180deg) translateY(30px);
+    }
+
+    100% {
+        transform: rotate(360deg) translateY(0px);
+    }
+}
+
+/* Floating Social Icons */
+.icon {
+    position: fixed;
+    font-size: 55px;
+    opacity: 0.12;
+    z-index: -1;
+}
+
+/* Instagram */
+.instagram {
+    top: 10%;
+    left: 5%;
+
+    animation: jalan1 18s linear infinite alternate;
+}
+
+/* WhatsApp */
+.whatsapp {
+    top: 70%;
+    left: 80%;
+
+    animation: jalan2 22s linear infinite alternate;
+}
+
+/* Gmail */
+.gmail {
+    top: 40%;
+    left: 45%;
+
+    animation: jalan3 25s linear infinite alternate;
+}
+
+/* Gerakan Random 1 */
+@keyframes jalan1 {
+
+    0% {
+        transform: translate(0,0) rotate(0deg);
+    }
+
+    25% {
+        transform: translate(200px,100px) rotate(90deg);
+    }
+
+    50% {
+        transform: translate(400px,-50px) rotate(180deg);
+    }
+
+    75% {
+        transform: translate(200px,200px) rotate(270deg);
+    }
+
+    100% {
+        transform: translate(500px,50px) rotate(360deg);
+    }
+}
+
+/* Gerakan Random 2 */
+@keyframes jalan2 {
+
+    0% {
+        transform: translate(0,0) rotate(0deg);
+    }
+
+    25% {
+        transform: translate(-250px,-120px) rotate(90deg);
+    }
+
+    50% {
+        transform: translate(-400px,50px) rotate(180deg);
+    }
+
+    75% {
+        transform: translate(-150px,-200px) rotate(270deg);
+    }
+
+    100% {
+        transform: translate(-500px,-50px) rotate(360deg);
+    }
+}
+
+/* Gerakan Random 3 */
+@keyframes jalan3 {
+
+    0% {
+        transform: translate(0,0) rotate(0deg);
+    }
+
+    20% {
+        transform: translate(150px,-150px) rotate(70deg);
+    }
+
+    40% {
+        transform: translate(-200px,100px) rotate(150deg);
+    }
+
+    60% {
+        transform: translate(250px,200px) rotate(220deg);
+    }
+
+    80% {
+        transform: translate(-150px,-100px) rotate(300deg);
+    }
+
+    100% {
+        transform: translate(100px,50px) rotate(360deg);
+    }
+}/* Floating Icons */
+.icon {
+    position: fixed;
+    font-size: 50px;
+    opacity: 0.10;
+    z-index: -1;
+}
+
+/* ========================= */
+/* ICON POSITION */
+/* ========================= */
+
+.instagram {
+    top: 10%;
+    left: 5%;
+
+    animation:
+    drift1 45s ease-in-out infinite alternate,
+    spinSlow 30s linear infinite;
+}
+
+.whatsapp {
+    top: 70%;
+    left: 80%;
+
+    animation:
+    drift2 60s ease-in-out infinite alternate,
+    spinReverse 40s linear infinite;
+}
+
+.gmail {
+    top: 40%;
+    left: 45%;
+
+    animation:
+    drift3 70s ease-in-out infinite alternate,
+    spinSlow 50s linear infinite;
+}
+
+.instagram2 {
+    top: 80%;
+    left: 20%;
+
+    animation:
+    drift4 90s ease-in-out infinite alternate,
+    spinReverse 60s linear infinite;
+}
+
+.whatsapp2 {
+    top: 15%;
+    left: 75%;
+
+    animation:
+    drift5 75s ease-in-out infinite alternate,
+    spinSlow 55s linear infinite;
+}
+
+.gmail2 {
+    top: 55%;
+    left: 10%;
+
+    animation:
+    drift6 100s ease-in-out infinite alternate,
+    spinReverse 80s linear infinite;
+}
+
+.instagram3 {
+    top: 30%;
+    left: 60%;
+
+    animation:
+    drift7 120s ease-in-out infinite alternate,
+    spinSlow 100s linear infinite;
+}
+
+.whatsapp3 {
+    top: 85%;
+    left: 50%;
+
+    animation:
+    drift8 140s ease-in-out infinite alternate,
+    spinReverse 120s linear infinite;
+}
+
+/* ========================= */
+/* ROTATION */
+/* ========================= */
+
+@keyframes spinSlow {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes spinReverse {
+    from {
+        transform: rotate(360deg);
+    }
+
+    to {
+        transform: rotate(0deg);
+    }
+}
+
+/* ========================= */
+/* DRIFT MOVEMENT */
+/* ========================= */
+
+@keyframes drift1 {
+    0%   { transform: translate(0,0); }
+    25%  { transform: translate(80px,-40px); }
+    50%  { transform: translate(140px,30px); }
+    75%  { transform: translate(40px,90px); }
+    100% { transform: translate(160px,-20px); }
+}
+
+@keyframes drift2 {
+    0%   { transform: translate(0,0); }
+    25%  { transform: translate(-60px,-60px); }
+    50%  { transform: translate(-140px,40px); }
+    75%  { transform: translate(-80px,100px); }
+    100% { transform: translate(-180px,-30px); }
+}
+
+@keyframes drift3 {
+    0%   { transform: translate(0,0); }
+    30%  { transform: translate(50px,-80px); }
+    60%  { transform: translate(-70px,60px); }
+    100% { transform: translate(100px,20px); }
+}
+
+@keyframes drift4 {
+    0%   { transform: translate(0,0); }
+    50%  { transform: translate(120px,-100px); }
+    100% { transform: translate(-40px,60px); }
+}
+
+@keyframes drift5 {
+    0%   { transform: translate(0,0); }
+    50%  { transform: translate(-100px,80px); }
+    100% { transform: translate(60px,-40px); }
+}
+
+@keyframes drift6 {
+    0%   { transform: translate(0,0); }
+    50%  { transform: translate(140px,50px); }
+    100% { transform: translate(-90px,-70px); }
+}
+
+@keyframes drift7 {
+    0%   { transform: translate(0,0); }
+    50%  { transform: translate(100px,-120px); }
+    100% { transform: translate(-120px,40px); }
+}
+
+@keyframes drift8 {
+    0%   { transform: translate(0,0); }
+    50%  { transform: translate(-140px,-60px); }
+    100% { transform: translate(80px,100px); }
+}
+
+/* ========================= */
+/* ABOUT FLOATING ICONS */
+/* ========================= */
+
+.about-icon {
+    position: fixed;
+    font-size: 50px;
+    opacity: 0.08;
+    z-index: -1;
+}
+
+/* Icon Position */
+
+.code {
+    top: 15%;
+    left: 8%;
+
+    animation:
+    driftA 90s ease-in-out infinite alternate,
+    rotateSlow 80s linear infinite;
+}
+
+.laptop {
+    top: 70%;
+    left: 75%;
+
+    animation:
+    driftB 120s ease-in-out infinite alternate,
+    rotateReverse 100s linear infinite;
+}
+
+.book {
+    top: 40%;
+    left: 50%;
+
+    animation:
+    driftC 100s ease-in-out infinite alternate,
+    rotateSlow 120s linear infinite;
+}
+
+.brain {
+    top: 20%;
+    left: 80%;
+
+    animation:
+    driftD 140s ease-in-out infinite alternate,
+    rotateReverse 130s linear infinite;
+}
+
+.star {
+    top: 85%;
+    left: 20%;
+
+    animation:
+    driftE 160s ease-in-out infinite alternate,
+    rotateSlow 140s linear infinite;
+}
+
+.gear {
+    top: 55%;
+    left: 10%;
+
+    animation:
+    driftF 180s ease-in-out infinite alternate,
+    rotateReverse 150s linear infinite;
+}
+
+/* Rotation */
+
+@keyframes rotateSlow {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes rotateReverse {
+
+    from {
+        transform: rotate(360deg);
+    }
+
+    to {
+        transform: rotate(0deg);
+    }
+}
+
+/* Floating Drift */
+
+@keyframes driftA {
+
+    0%   { transform: translate(0,0); }
+    50%  { transform: translate(120px,-60px); }
+    100% { transform: translate(-80px,40px); }
+}
+
+@keyframes driftB {
+
+    0%   { transform: translate(0,0); }
+    50%  { transform: translate(-140px,80px); }
+    100% { transform: translate(60px,-100px); }
+}
+
+@keyframes driftC {
+
+    0%   { transform: translate(0,0); }
+    50%  { transform: translate(100px,120px); }
+    100% { transform: translate(-100px,-40px); }
+}
+
+@keyframes driftD {
+
+    0%   { transform: translate(0,0); }
+    50%  { transform: translate(-120px,-80px); }
+    100% { transform: translate(80px,60px); }
+}
+
+@keyframes driftE {
+
+    0%   { transform: translate(0,0); }
+    50%  { transform: translate(150px,-50px); }
+    100% { transform: translate(-60px,120px); }
+}
+
+@keyframes driftF {
+
+    0%   { transform: translate(0,0); }
+    50%  { transform: translate(-100px,100px); }
+    100% { transform: translate(120px,-70px); }
+}
+
+/* Link Kontak */
+.link-kontak {
+    color: cyan;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* Hover Link */
+.link-kontak:hover {
+    color: white;
+    text-shadow: 0 0 10px cyan;
+}
